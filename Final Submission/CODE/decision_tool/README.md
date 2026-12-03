@@ -2,17 +2,17 @@
 
 Interactive Flask + D3 research prototype. It compares *estimated* win probabilities for going for it, kicking a field goal, or punting. This is just for demo for optimal-coaching decision engine.
 
-## Start on Mac / VS Code
+## Start
 
-1. Open `NFL_Fourth_Down_Starter` in VS Code.
+1. Open this `decision_tool` folder in VS Code.
 2. In Terminal:
    ```bash
    python3 -m venv .venv
    source .venv/bin/activate
-   pip install -r requirements.txt
+   pip install -r ../requirements.txt
    python app.py
    ```
-3. Open `http://127.0.0.1:5000` in your browser. D3 loads from a CDN, so internet access is needed for the chart.
+3. Open `http://127.0.0.1:5001` in your browser. D3 loads from a CDN, so internet access is needed for the chart.
 4. If you already have the original `.venv`, use it, but ensure `scikit-learn==1.6.1` before loading the trusted models.
 
 ## Data and methodology

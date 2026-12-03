@@ -6,7 +6,7 @@
 2. Download that CSV into this project's `benchmark/` folder.
 3. Install R from https://cran.r-project.org/ and, once, in a Mac terminal run: `Rscript -e "install.packages('nfl4th', repos='https://cloud.r-project.org')"`.
 4. Open VS Code terminal in the **project root**, and run `Rscript benchmark/02_run_nfl4th.R`. This writes `benchmark/nfl4th_results_2025.csv`. An internet connection is needed for package game-context resources. Some scenarios may fail to compute; the script reports failures instead of inventing results.
-5. In the same project root, activate `.venv` and run: `python benchmark/03_compare_benchmark.py` (the Python requirements match `requirements.txt`). This writes `benchmark/benchmark_comparison_2025.csv` and prints aggregate statistics.
+5. In the same project root, activate `.venv` and run: `python benchmark/03_compare_benchmark.py` (the Python requirements are in `../requirements.txt`). This writes `benchmark/benchmark_comparison_2025.csv` and prints aggregate statistics.
 
 ## Methodology / interpretation
 

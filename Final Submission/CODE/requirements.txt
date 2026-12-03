@@ -1,0 +1,14 @@
+# Python packages needed to run everything in Final Submission/CODE.
+# Install with:  pip install -r requirements.txt
+
+# Decision tool (Flask web app + win probability engine)
+Flask>=3.1,<4
+numpy>=2.0,<3
+pandas>=2.2,<4
+scikit-learn==1.6.1   # must match the version the saved models were trained with
+joblib>=1.4,<2
+
+# Expected points model, bootstrap and disappointment notebooks
+nflreadpy             # downloads nflverse play-by-play data
+pyarrow               # needed to convert nflreadpy's Polars data to pandas
+notebook              # to open and run the .ipynb notebooks
